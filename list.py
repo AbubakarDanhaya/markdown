@@ -37,4 +37,21 @@ print("new list", my_list)
 for number in [1, 3, 5, 7, 9, 11]:
     if number in my_list:
         my_list.remove(number)
+
 print("the list", my_list)
+
+popped_item = my_list.pop()
+print("This is the last element in the list", popped_item)
+
+# Slicing
+sub_list = my_list[1:3]
+print(sub_list)
+
+names = ["isah", "umar", "yusuf", "zahraddeen", "aliyu"]
+print("original names", names)
+names.sort()
+print("sorted names", names)
+
+nums = [5, 2, 1, 8, 9, 3]
+sorted_nums = sorted(nums)
+print("sorted numbers", sorted_nums)
